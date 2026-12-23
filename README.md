@@ -2,6 +2,8 @@
 
 I'm a third-year Computer Science (AI/ML) student who likes taking a model all the way to something people can open and use. I'm looking for a **software engineering internship**.
 
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/donepudi-tanya-0a9380379/)**
+
 ## Impact
 
 <img src="assets/impact.svg" width="100%" alt="6M+ NYC taxi trips used for training, 25.7% lower error than the baseline, 1,234 IPL matches modelled.">
