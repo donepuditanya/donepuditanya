@@ -26,7 +26,7 @@ Restores dark, noisy product photos so warranty teams can read them.<br>
 Shows how an operating system allocates memory, with four strategies running side by side.<br>
 `JavaScript` `Node.js`
 
-**[IPL 2027 Winner Predictor](https://github.com/donepuditanya/ipl-2027-winner-predictor)**<br>
+**[IPL 2027 Winner Predictor](https://github.com/donepuditanya/ipl-2027-winner-predictor)** · [Live demo](https://donepuditanya.github.io/ipl-2027-winner-predictor/)<br>
 Simulates 50,000 seasons from 1,234 matches, and is honest about how open the title race is.<br>
 `scikit-learn` `pandas`
 
