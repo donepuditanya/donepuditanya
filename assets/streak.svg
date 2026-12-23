@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 306" width="800" height="306" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif"><rect width="800" height="306" rx="20" fill="#0F2F5C"/><text x="44" y="84" font-size="30" fill="#FFFFFF" font-weight="600" text-anchor="start">Streak loads after the first update</text><path d="M44 236H756" stroke="#2E5C99" stroke-width="16" stroke-linecap="round"/><g transform="translate(100 222)"><g >
+<path d="M-52 -18V-62Q-52 -78 -36 -78H14Q28 -78 34 -64L44 -40Q58 -38 58 -24V-18Z" fill="#1E9E6A"/>
+<path d="M-52 -50V-62Q-52 -78 -36 -78H14Q28 -78 34 -64L40 -50Z" fill="#FFC233"/>
+<path d="M-38 -34V-62H-10V-34ZM0 -34V-62H18Q24 -62 27 -55L35 -34Z" fill="#DDF1FF"/>
+<circle cx="14" cy="-48" r="3.5" fill="#0F2F5C"/><circle cx="25" cy="-48" r="3.5" fill="#0F2F5C"/>
+<path d="M14 -41Q19 -36 25 -41" stroke="#0F2F5C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<circle cx="55" cy="-28" r="4" fill="#FFF3C4"/></g>
+<g fill="#0A1C38" stroke="#FFFFFF" stroke-width="4"><circle cx="-32" cy="-13" r="11"/><circle cx="38" cy="-13" r="11"/></g></g></svg>
